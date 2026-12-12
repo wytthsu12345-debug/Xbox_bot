@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: xbox-checker-bot
+    runtime: docker
+    plan: free
+    autoDeploy: true
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: OWNER_ID
+        value: "5632618672"

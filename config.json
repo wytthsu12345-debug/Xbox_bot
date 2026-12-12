@@ -1,0 +1,11 @@
+{
+  "bot_token": "9291958931:AAGrg2mPul8WZIND1zcuuQU_gpZidgzwL9w",
+  "workers": 8,
+  "market": "US",
+  "language": "en-US",
+  "fetch_games": true,
+  "max_accounts": 5000,
+  "allowed_users": [
+    5632618672
+  ]
+}
